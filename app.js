@@ -69,7 +69,7 @@
       const on = store.get(key(day.date, it.id, ch));
       return `<button class="posted" aria-pressed="${on}" data-key="${key(day.date, it.id, ch)}" data-day="${day.date}">${CH[ch]}</button>`;
     }).join('')}</div>` : '';
-    const caps = it.captions.length ? `<div class="row"><span class="row-label">แคปชั่น</span>${it.captions.filter(c => captions[c]).map(c => `<button class="copy" data-cap="${c}">คัดลอกแคปชั่น ${CH[c]}</button>`).join('')}</div>` : '';
+    const caps = it.captions.length ? `<div class="row"><span class="row-label">แคปชั่น</span>${it.captions.filter(c => captions[c]).map(c => `<button class="copy" data-cap="${c}">คัดลอกแคปชั่น ${LABEL[c] || CH[c]}</button>`).join('')}</div>` : '';
     const head = `<h3>${esc(it.title)}</h3><p class="facts">${esc(facts)}</p>${n}`;
     if (it.kind === 'slides') return `<article class="item wide"><div class="body">${head}${mediaHTML(it)}${downloads}${posted}${caps}</div></article>`;
     return `<article class="item">${mediaHTML(it)}<div class="body">${head}${downloads}${posted}${caps}</div></article>`;
@@ -87,7 +87,9 @@
     if (el) { el.querySelector('.txt').textContent = `โพสต์แล้ว ${done} จาก ${total} ช่องทาง`; el.querySelector('i').style.width = total ? `${(done / total) * 100}%` : '0'; }
   }
 
+  let LABEL = {};
   function render(data) {
+    LABEL = data.captionLabels || {};
     const today = todayISO();
     const todayDay = data.days.find(d => d.date === today && d.uploadFolder);
     document.getElementById('upload-main').href = todayDay ? todayDay.uploadFolder : data.uploadFolder;
@@ -117,7 +119,7 @@
         return;
       }
       const c = e.target.closest('.copy');
-      if (c) { const ok = await copyText(data.captions[c.dataset.cap]); toast(ok ? `คัดลอกแคปชั่น ${CH[c.dataset.cap]} แล้ว` : 'คัดลอกไม่ได้ ลองกดค้างที่ข้อความแทน'); return; }
+      if (c) { const ok = await copyText(data.captions[c.dataset.cap]); toast(ok ? `คัดลอกแคปชั่น ${LABEL[c.dataset.cap] || CH[c.dataset.cap]} แล้ว` : 'คัดลอกไม่ได้ ลองกดค้างที่ข้อความแทน'); return; }
       const v = e.target.closest('.poster[data-drive]');
       if (v) {
         const f = document.createElement('iframe');
