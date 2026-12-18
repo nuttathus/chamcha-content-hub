@@ -47,6 +47,9 @@
       }).join('');
       return `<div class="strip">${thumbs}</div>`;
     }
+    if (it.kind === 'video' && it.previewVideo) {
+      return `<div class="media"><video class="vid" src="${it.previewVideo}" poster="${it.poster}" controls playsinline preload="none" aria-label="ตัวอย่าง ${esc(it.title)}"></video></div>`;
+    }
     if (it.kind === 'video') {
       return `<div class="media"><button class="poster" data-drive="${it.files[0].drive}" aria-label="เล่นตัวอย่าง ${esc(it.title)}"><img src="${it.poster}" alt="" loading="lazy"><span class="play"></span></button></div>`;
     }

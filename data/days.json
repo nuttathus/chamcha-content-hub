@@ -21,10 +21,29 @@
           "lang": "ไทย อังกฤษ จีน",
           "format": "แนวตั้ง 9:16",
           "poster": "assets/2026-12-18/reel-th.jpg",
-          "files": [{ "label": "ดาวน์โหลดคลิป", "name": "Chamcha-Reel-TH-EN-CN.mp4", "drive": "1JFC2C6JBoO4Lvc_ePoS-jttpdH6TZ38M", "size": "6.2 MB" }],
-          "channels": ["tiktok", "ig", "fb"],
-          "captions": ["tiktok", "ig", "fb"],
-          "next": { "device": "mac", "text": "ใส่เพลงหรือเสียงพากย์ใน CapCut ก่อนโพสต์ หรือเลือกเพลงในแอปตอนโพสต์" }
+          "files": [
+            {
+              "label": "ดาวน์โหลดคลิป",
+              "name": "Chamcha-Reel-TH-EN-CN.mp4",
+              "drive": "1JFC2C6JBoO4Lvc_ePoS-jttpdH6TZ38M",
+              "size": "6.2 MB"
+            }
+          ],
+          "channels": [
+            "tiktok",
+            "ig",
+            "fb"
+          ],
+          "captions": [
+            "tiktok",
+            "ig",
+            "fb"
+          ],
+          "next": {
+            "device": "mac",
+            "text": "ใส่เพลงหรือเสียงพากย์ใน CapCut ก่อนโพสต์ หรือเลือกเพลงในแอปตอนโพสต์"
+          },
+          "previewVideo": "previews/reel-th.mp4"
         },
         {
           "id": "reel-cn",
@@ -33,10 +52,25 @@
           "lang": "จีน อังกฤษ",
           "format": "แนวตั้ง 9:16",
           "poster": "assets/2026-12-18/reel-cn.jpg",
-          "files": [{ "label": "ดาวน์โหลดคลิป", "name": "Chamcha-Reel-Rednote-CN.mp4", "drive": "1XKhydRXSbz20XzHL1VLSBTh-Da_gsUyu", "size": "6.2 MB" }],
-          "channels": ["rednote"],
-          "captions": ["rednote"],
-          "next": { "device": "mac", "text": "ใส่เพลงใน CapCut หรือเลือกเพลงใน Rednote ตอนโพสต์" }
+          "files": [
+            {
+              "label": "ดาวน์โหลดคลิป",
+              "name": "Chamcha-Reel-Rednote-CN.mp4",
+              "drive": "1XKhydRXSbz20XzHL1VLSBTh-Da_gsUyu",
+              "size": "6.2 MB"
+            }
+          ],
+          "channels": [
+            "rednote"
+          ],
+          "captions": [
+            "rednote"
+          ],
+          "next": {
+            "device": "mac",
+            "text": "ใส่เพลงใน CapCut หรือเลือกเพลงใน Rednote ตอนโพสต์"
+          },
+          "previewVideo": "previews/reel-cn.mp4"
         },
         {
           "id": "slides-igfb",
@@ -44,19 +78,59 @@
           "title": "ชุดสไลด์ ร้านอาหารบนต้นไม้",
           "lang": "ไทย อังกฤษ จีน",
           "format": "6 รูป 4:5",
-          "thumbs": ["assets/2026-12-18/ig-1.jpg", "assets/2026-12-18/ig-2.jpg", "assets/2026-12-18/ig-3.jpg", "assets/2026-12-18/ig-4.jpg", "assets/2026-12-18/ig-5.jpg", "assets/2026-12-18/ig-6.jpg"],
+          "thumbs": [
+            "assets/2026-12-18/ig-1.jpg",
+            "assets/2026-12-18/ig-2.jpg",
+            "assets/2026-12-18/ig-3.jpg",
+            "assets/2026-12-18/ig-4.jpg",
+            "assets/2026-12-18/ig-5.jpg",
+            "assets/2026-12-18/ig-6.jpg"
+          ],
           "files": [
-            { "label": "1", "name": "Chamcha-IG-FB-4x5-01.jpg", "drive": "1M1hL7krUVKd4sKeCqLSqEiqaisE52TFv" },
-            { "label": "2", "name": "Chamcha-IG-FB-4x5-02.jpg", "drive": "1edVFJhQUPK-CrbXeOenlQzNjXpH-QTed" },
-            { "label": "3", "name": "Chamcha-IG-FB-4x5-03.jpg", "drive": "1ECmMp_oZOqBt8Ge52z_YP2kL1c42_YvE" },
-            { "label": "4", "name": "Chamcha-IG-FB-4x5-04.jpg", "drive": "1s-XOZwfEiXkIGPbYzxML2Zc0pu_OcdyQ" },
-            { "label": "5", "name": "Chamcha-IG-FB-4x5-05.jpg", "drive": "1HJt4ladOOz-RL4cYilEg6slA4zx8xKrh" },
-            { "label": "6", "name": "Chamcha-IG-FB-4x5-06.jpg", "drive": "10KtMMfHhULAFdaWQmkAc88i1dntTu5Ul" }
+            {
+              "label": "1",
+              "name": "Chamcha-IG-FB-4x5-01.jpg",
+              "drive": "1M1hL7krUVKd4sKeCqLSqEiqaisE52TFv"
+            },
+            {
+              "label": "2",
+              "name": "Chamcha-IG-FB-4x5-02.jpg",
+              "drive": "1edVFJhQUPK-CrbXeOenlQzNjXpH-QTed"
+            },
+            {
+              "label": "3",
+              "name": "Chamcha-IG-FB-4x5-03.jpg",
+              "drive": "1ECmMp_oZOqBt8Ge52z_YP2kL1c42_YvE"
+            },
+            {
+              "label": "4",
+              "name": "Chamcha-IG-FB-4x5-04.jpg",
+              "drive": "1s-XOZwfEiXkIGPbYzxML2Zc0pu_OcdyQ"
+            },
+            {
+              "label": "5",
+              "name": "Chamcha-IG-FB-4x5-05.jpg",
+              "drive": "1HJt4ladOOz-RL4cYilEg6slA4zx8xKrh"
+            },
+            {
+              "label": "6",
+              "name": "Chamcha-IG-FB-4x5-06.jpg",
+              "drive": "10KtMMfHhULAFdaWQmkAc88i1dntTu5Ul"
+            }
           ],
           "folder": "https://drive.google.com/drive/folders/1VtzgEj1AOMjJalGA-eVpKPRIKNUaMfNr",
-          "channels": ["ig", "fb"],
-          "captions": ["ig", "fb"],
-          "next": { "device": "ready", "text": "รูปที่มีลายน้ำบล็อกเกอร์ต้องขออนุญาตเจ้าของรูปก่อน" }
+          "channels": [
+            "ig",
+            "fb"
+          ],
+          "captions": [
+            "ig",
+            "fb"
+          ],
+          "next": {
+            "device": "ready",
+            "text": "รูปที่มีลายน้ำบล็อกเกอร์ต้องขออนุญาตเจ้าของรูปก่อน"
+          }
         },
         {
           "id": "slides-rn",
@@ -64,19 +138,57 @@
           "title": "ชุดสไลด์ภาษาจีน",
           "lang": "จีน อังกฤษ",
           "format": "6 รูป 3:4",
-          "thumbs": ["assets/2026-12-18/rn-1.jpg", "assets/2026-12-18/rn-2.jpg", "assets/2026-12-18/rn-3.jpg", "assets/2026-12-18/rn-4.jpg", "assets/2026-12-18/rn-5.jpg", "assets/2026-12-18/rn-6.jpg"],
+          "thumbs": [
+            "assets/2026-12-18/rn-1.jpg",
+            "assets/2026-12-18/rn-2.jpg",
+            "assets/2026-12-18/rn-3.jpg",
+            "assets/2026-12-18/rn-4.jpg",
+            "assets/2026-12-18/rn-5.jpg",
+            "assets/2026-12-18/rn-6.jpg"
+          ],
           "files": [
-            { "label": "1", "name": "Chamcha-Rednote-3x4-01.jpg", "drive": "1q1sz5jCxUnFPnCI9cex8obov8bmy2c3V" },
-            { "label": "2", "name": "Chamcha-Rednote-3x4-02.jpg", "drive": "1j7AHgAFU6zVgCSvkDdXVbf_UwkZSCUVn" },
-            { "label": "3", "name": "Chamcha-Rednote-3x4-03.jpg", "drive": "1zAKikH568HLdURX-JHFgCSRaQxwIAQAP" },
-            { "label": "4", "name": "Chamcha-Rednote-3x4-04.jpg", "drive": "1ZmBHusNzYulmAo8iAHJQcKI7VbNIqwaW" },
-            { "label": "5", "name": "Chamcha-Rednote-3x4-05.jpg", "drive": "1vamg7cVvhKMhpHhbG4HOJpkzwZTyQFC7" },
-            { "label": "6", "name": "Chamcha-Rednote-3x4-06.jpg", "drive": "1K4NyGd-yEv5mq6XzE0G10y10q7nnF4q1" }
+            {
+              "label": "1",
+              "name": "Chamcha-Rednote-3x4-01.jpg",
+              "drive": "1q1sz5jCxUnFPnCI9cex8obov8bmy2c3V"
+            },
+            {
+              "label": "2",
+              "name": "Chamcha-Rednote-3x4-02.jpg",
+              "drive": "1j7AHgAFU6zVgCSvkDdXVbf_UwkZSCUVn"
+            },
+            {
+              "label": "3",
+              "name": "Chamcha-Rednote-3x4-03.jpg",
+              "drive": "1zAKikH568HLdURX-JHFgCSRaQxwIAQAP"
+            },
+            {
+              "label": "4",
+              "name": "Chamcha-Rednote-3x4-04.jpg",
+              "drive": "1ZmBHusNzYulmAo8iAHJQcKI7VbNIqwaW"
+            },
+            {
+              "label": "5",
+              "name": "Chamcha-Rednote-3x4-05.jpg",
+              "drive": "1vamg7cVvhKMhpHhbG4HOJpkzwZTyQFC7"
+            },
+            {
+              "label": "6",
+              "name": "Chamcha-Rednote-3x4-06.jpg",
+              "drive": "1K4NyGd-yEv5mq6XzE0G10y10q7nnF4q1"
+            }
           ],
           "folder": "https://drive.google.com/drive/folders/1VZkUzuTIAZTrnNTFvnEO0Sb9vXMwP7x-",
-          "channels": ["rednote"],
-          "captions": ["rednote"],
-          "next": { "device": "ready", "text": "ตั้งตำแหน่งเป็นเชียงใหม่ (清迈)" }
+          "channels": [
+            "rednote"
+          ],
+          "captions": [
+            "rednote"
+          ],
+          "next": {
+            "device": "ready",
+            "text": "ตั้งตำแหน่งเป็นเชียงใหม่ (清迈)"
+          }
         },
         {
           "id": "logo",
@@ -85,10 +197,20 @@
           "lang": "",
           "format": "PNG",
           "poster": "assets/2026-12-18/logo-preview.jpg",
-          "files": [{ "label": "ดาวน์โหลดโลโก้", "name": "Chamcha-logo-white.png", "drive": "1eZmKauMyfu7oVrjFIz8WjjhysYAXGd5k", "size": "13 KB" }],
+          "files": [
+            {
+              "label": "ดาวน์โหลดโลโก้",
+              "name": "Chamcha-logo-white.png",
+              "drive": "1eZmKauMyfu7oVrjFIz8WjjhysYAXGd5k",
+              "size": "13 KB"
+            }
+          ],
           "channels": [],
           "captions": [],
-          "next": { "device": "pc", "text": "ใช้วางบนคลิปตอนตัดต่อด้วย HyperFrames" }
+          "next": {
+            "device": "pc",
+            "text": "ใช้วางบนคลิปตอนตัดต่อด้วย HyperFrames"
+          }
         }
       ]
     },
@@ -104,12 +226,30 @@
           "format": "แนวตั้ง 9:16",
           "poster": "assets/2026-12-17/red-video.jpg",
           "files": [
-            { "label": "ดาวน์โหลดคลิป", "name": "Chamcha-RED-video.mp4", "drive": "1pLHo-EsJYW25IelJQgC-GQLad6VCZ0ly", "size": "6.3 MB" },
-            { "label": "ดาวน์โหลดภาพปก", "name": "Chamcha-RED-cover.jpg", "drive": "1kzAJsQ1xA9mUGiYacARZnMKkJef2_JQC", "size": "370 KB" }
+            {
+              "label": "ดาวน์โหลดคลิป",
+              "name": "Chamcha-RED-video.mp4",
+              "drive": "1pLHo-EsJYW25IelJQgC-GQLad6VCZ0ly",
+              "size": "6.3 MB"
+            },
+            {
+              "label": "ดาวน์โหลดภาพปก",
+              "name": "Chamcha-RED-cover.jpg",
+              "drive": "1kzAJsQ1xA9mUGiYacARZnMKkJef2_JQC",
+              "size": "370 KB"
+            }
           ],
-          "channels": ["rednote"],
-          "captions": ["rednote"],
-          "next": { "device": "ready", "text": "ตั้งภาพปกเป็นไฟล์ Chamcha-RED-cover.jpg" }
+          "channels": [
+            "rednote"
+          ],
+          "captions": [
+            "rednote"
+          ],
+          "next": {
+            "device": "ready",
+            "text": "ตั้งภาพปกเป็นไฟล์ Chamcha-RED-cover.jpg"
+          },
+          "previewVideo": "previews/red-video.mp4"
         },
         {
           "id": "checklist",
@@ -118,10 +258,20 @@
           "lang": "ไทย",
           "format": "JPG",
           "poster": "assets/2026-12-17/checklist.jpg",
-          "files": [{ "label": "ดาวน์โหลดรูป", "name": "Chamcha-staff-checklist.jpg", "drive": "12PD-fqc9k--8pyMredWMQJMhJGShBmsI", "size": "720 KB" }],
+          "files": [
+            {
+              "label": "ดาวน์โหลดรูป",
+              "name": "Chamcha-staff-checklist.jpg",
+              "drive": "12PD-fqc9k--8pyMredWMQJMhJGShBmsI",
+              "size": "720 KB"
+            }
+          ],
           "channels": [],
           "captions": [],
-          "next": { "device": "team", "text": "ส่งในกลุ่มไลน์พนักงาน ใช้ภายในร้าน ไม่ต้องโพสต์" }
+          "next": {
+            "device": "team",
+            "text": "ส่งในกลุ่มไลน์พนักงาน ใช้ภายในร้าน ไม่ต้องโพสต์"
+          }
         }
       ]
     }
