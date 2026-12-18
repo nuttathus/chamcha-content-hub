@@ -92,6 +92,9 @@
   function render(data) {
     LABEL = data.captionLabels || {};
     const today = todayISO();
+    const todayDay = data.days.find(d => d.date === today && d.uploadFolder);
+    const daily = (data.uploadFolders || {})[today] || (todayDay ? todayDay.uploadFolder : data.uploadFolder);
+    if (daily) document.getElementById('daily-main').href = daily;
     document.getElementById('folder-main').href = data.contentFolder;
     document.getElementById('plan-main').href = data.planDoc;
 
@@ -99,7 +102,7 @@
     document.getElementById('days').innerHTML = days.map(day => {
       const { total, done } = dayStats(day);
       const isToday = day.date === today;
-      const up = day.uploadFolder ? `<a class="day-upload" href="${day.uploadFolder}" target="_blank" rel="noopener">อัปโหลดรูป-คลิปของวันนี้</a>` : '';
+      const up = day.uploadFolder ? `<a class="day-upload" href="${day.uploadFolder}" target="_blank" rel="noopener">อัปโหลดข้อมูลรายวัน</a>` : '';
       return `<section class="day${isToday ? ' today' : ''}" aria-labelledby="h-${day.date}">
         <span class="knot" aria-hidden="true"></span>
         <div class="day-head"><h2 id="h-${day.date}">${thaiDate(day.date)}</h2>${isToday ? '<span class="today-tag">วันนี้</span>' : ''}</div>
