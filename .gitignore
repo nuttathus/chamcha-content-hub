@@ -1,0 +1,4 @@
+work/
+_hf_*/
+__pycache__/
+*.pl*

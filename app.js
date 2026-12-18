@@ -92,7 +92,8 @@
     LABEL = data.captionLabels || {};
     const today = todayISO();
     const todayDay = data.days.find(d => d.date === today && d.uploadFolder);
-    document.getElementById('upload-main').href = todayDay ? todayDay.uploadFolder : data.uploadFolder;
+    const folders = data.uploadFolders || {};
+    document.getElementById('upload-main').href = folders[today] || (todayDay ? todayDay.uploadFolder : data.uploadFolder);
     document.getElementById('folder-main').href = data.contentFolder;
     document.getElementById('plan-main').href = data.planDoc;
 
@@ -105,7 +106,7 @@
         <span class="knot" aria-hidden="true"></span>
         <div class="day-head"><h2 id="h-${day.date}">${thaiDate(day.date)}</h2>${isToday ? '<span class="today-tag">วันนี้</span>' : ''}</div>
         <div class="day-meta"><span>ทำสื่อ ${day.items.length} ชิ้น</span>${total ? `<span class="progress" data-stats="${day.date}"><span class="bar"><i style="width:${(done / total) * 100}%"></i></span><span class="txt">โพสต์แล้ว ${done} จาก ${total} ช่องทาง</span></span>` : ''}${up}</div>
-        <div class="items">${day.items.map(it => itemHTML(day, it, data.captions)).join('')}</div>
+        ${day.note ? `<p class="day-note">${esc(day.note)}</p>` : ''}<div class="items">${day.items.map(it => itemHTML(day, it, data.captions)).join('')}</div>
       </section>`;
     }).join('');
 
