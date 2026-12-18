@@ -28,7 +28,7 @@ take the most reasonable reading, and write what you decided into the day's `not
      is a folder `Uploads จากทีม/YYYY-MM-DD/HHmm <sender>/` holding the files, `คำสั่งงาน.txt` and
      `order.json`. Find them with `search_files`:
      `'1ontKmD9M9oJYh7vV0ziJ55BgEt2uR2Qr' in ancestors and title = 'order.json' and createdTime > '<last_run_utc>'`
-     (follow every page; drop ids already in `processed`). Read each with `read_file_content` (or download it).
+     (follow every page; drop ids already in `processed`). Get each with `download_file_content` and parse the JSON. (`read_file_content` adds Markdown escapes such as `\_` and `\[`; if you use it, strip the backslash before `_ [ ] * #` first.) An order whose `details` says "ทดสอบระบบ" is a test: add its ids to `processed` and make nothing.
      Fields: `sender`, `make` (`auto` | `reel` | `slideshow` | `carousel`), `languages` (`th`,`en`,`cn`),
      `channels` (`fb`,`ig`,`tiktok`,`rednote`), `details`, `notes`, `caption`, and `files[]` with `name`,
      `type` (`image`|`video`) and `ids`. One id = the whole file. Several ids = parts of one file in order
