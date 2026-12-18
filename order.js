@@ -1,6 +1,6 @@
 (function () {
   // Web app URL from Apps Script (Deploy > Web app). Empty = not connected yet.
-  const ENDPOINT = '';
+  const ENDPOINT = 'https://script.google.com/macros/s/AKfycbwC8DnQCNRE44KnLLpwqxv8M4i5BrTZwXELH93ORNNdfPvR5CtaipcvvMxLo4tFL7_m/exec';
 
   const CHUNK = 6 * 1024 * 1024;          // 6 MB per request (also small enough for the nightly run to download)
   const MAX_VIDEO = 150 * 1024 * 1024;
