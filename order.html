@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>สั่งงานทำสื่อ | คลังสื่อฉำฉา</title>
+<meta name="description" content="ส่งรูป วิดีโอ และรายละเอียดงานที่อยากได้ ให้ระบบทำคลิปและภาพโปรโมทร้านฉำฉา ดอยคำ">
+<link rel="icon" href="assets/logo-white.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Prompt:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="order.css?v=1">
+</head>
+<body class="order-page">
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <img src="assets/logo-white.png" alt="โลโก้ฉำฉา" width="64" height="62">
+      <div>
+        <h1>สั่งงานทำสื่อ</h1>
+        <p>ใส่รูปหรือวิดีโอ บอกว่าเป็นเรื่องอะไรและอยากได้งานแบบไหน แล้วกดส่งทีละรอบ ส่งก่อนเที่ยงคืน งานจะขึ้นในคลังสื่อก่อน 08:00 ของวันถัดไป</p>
+      </div>
+    </div>
+    <nav class="top-actions" aria-label="ทางลัด">
+      <a class="btn btn-ghost" href="./">กลับไปคลังสื่อ</a>
+    </nav>
+  </div>
+</header>
+
+<main class="order-wrap">
+  <p class="banner" id="offline" hidden>หน้านี้ยังไม่ได้เชื่อมกับ Google Drive จึงยังส่งงานไม่ได้ ระหว่างนี้อัปโหลดไฟล์ใส่<a id="fallback-folder" href="https://drive.google.com/drive/folders/1ontKmD9M9oJYh7vV0ziJ55BgEt2uR2Qr" target="_blank" rel="noopener">โฟลเดอร์ Drive ของทีม</a>ไปก่อน</p>
+
+  <form id="order" class="sheet" novalidate>
+    <div class="field">
+      <label for="sender">ชื่อคนส่ง</label>
+      <input id="sender" name="sender" type="text" autocomplete="nickname" maxlength="40" placeholder="เช่น ฝน" required>
+      <p class="err" data-for="sender"></p>
+    </div>
+
+    <div class="field">
+      <span class="label" id="l-photos">ภาพ</span>
+      <div class="pick">
+        <label class="pick-btn" for="photos">เพิ่มรูป</label>
+        <input id="photos" type="file" accept="image/*" multiple aria-labelledby="l-photos">
+        <span class="hint">เลือกได้หลายรูป รูปใหญ่จะย่อให้อัตโนมัติ</span>
+      </div>
+      <ul class="tiles" id="photo-list" aria-label="รูปที่เลือก"></ul>
+    </div>
+
+    <div class="field">
+      <span class="label" id="l-videos">วิดีโอ</span>
+      <div class="pick">
+        <label class="pick-btn" for="videos">เพิ่มวิดีโอ</label>
+        <input id="videos" type="file" accept="video/*" multiple aria-labelledby="l-videos">
+        <span class="hint">คลิปละไม่เกิน 150 MB คลิปสั้น 5–20 วินาทีใช้งานได้ดีที่สุด</span>
+      </div>
+      <ul class="tiles" id="video-list" aria-label="วิดีโอที่เลือก"></ul>
+      <p class="err" data-for="files"></p>
+    </div>
+
+    <fieldset class="field">
+      <legend>อยากได้งานแบบไหน</legend>
+      <div class="pills">
+        <label><input type="radio" name="make" value="auto" checked><span>ให้ระบบเลือกให้</span></label>
+        <label><input type="radio" name="make" value="reel"><span>คลิปสั้น (รีล)</span></label>
+        <label><input type="radio" name="make" value="slideshow"><span>สไลด์โชว์รูป</span></label>
+        <label><input type="radio" name="make" value="carousel"><span>ภาพชุดเลื่อนดู</span></label>
+      </div>
+    </fieldset>
+
+    <div class="two">
+      <fieldset class="field">
+        <legend>ภาษาในงาน</legend>
+        <div class="pills">
+          <label><input type="checkbox" name="lang" value="th" checked><span>ไทย</span></label>
+          <label><input type="checkbox" name="lang" value="en" checked><span>อังกฤษ</span></label>
+          <label><input type="checkbox" name="lang" value="cn" checked><span>จีน</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="field">
+        <legend>จะโพสต์ที่</legend>
+        <div class="pills">
+          <label><input type="checkbox" name="ch" value="fb" checked><span>Facebook</span></label>
+          <label><input type="checkbox" name="ch" value="ig" checked><span>Instagram</span></label>
+          <label><input type="checkbox" name="ch" value="tiktok" checked><span>TikTok</span></label>
+          <label><input type="checkbox" name="ch" value="rednote" checked><span>Rednote</span></label>
+        </div>
+      </fieldset>
+    </div>
+
+    <div class="field">
+      <label for="details">รายละเอียด</label>
+      <p class="help" id="h-details">รูปหรือคลิปนี้คืออะไร มีข้อมูลอะไรต้องใส่ เช่น ชื่อเมนู ราคา วันที่จัดงาน</p>
+      <textarea id="details" name="details" rows="3" aria-describedby="h-details" placeholder="เช่น บิงซูมะม่วงเมนูใหม่ 159 บาท เริ่มขายวันเสาร์นี้"></textarea>
+    </div>
+
+    <div class="field">
+      <label for="notes">หมายเหตุ</label>
+      <p class="help" id="h-notes">อยากให้งานออกมาแบบไหน เช่น จังหวะ อารมณ์ รูปไหนขึ้นก่อน ข้อความที่อยากให้ขึ้นจอ</p>
+      <textarea id="notes" name="notes" rows="3" aria-describedby="h-notes" placeholder="เช่น เปิดด้วยรูปวิวดอย จังหวะสบายๆ เน้นว่าเด็กเล่นฟรี"></textarea>
+    </div>
+
+    <div class="field">
+      <label for="caption">แคปชั่น <span class="opt">ไม่บังคับ</span></label>
+      <p class="help" id="h-caption">ถ้ามีแคปชั่นที่อยากใช้ ใส่ไว้ได้ ระบบจะเกลาและแปลเป็นภาษาอื่นให้ ถ้าเว้นว่างไว้ ระบบจะเขียนให้เอง</p>
+      <textarea id="caption" name="caption" rows="3" aria-describedby="h-caption"></textarea>
+    </div>
+
+    <div class="field" id="pin-field" hidden>
+      <label for="pin">รหัสทีม</label>
+      <input id="pin" name="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="12">
+      <p class="err" data-for="pin"></p>
+    </div>
+
+    <div class="send-bar">
+      <div class="send-info">
+        <span id="tally">ยังไม่ได้เลือกไฟล์</span>
+        <div class="send-progress" id="progress" hidden><span class="bar"><i></i></span><span class="txt" aria-live="polite"></span></div>
+      </div>
+      <button type="submit" class="btn btn-primary send" id="send">ส่งรอบนี้</button>
+    </div>
+    <p class="err form-err" id="form-err" role="alert"></p>
+  </form>
+
+  <section class="done sheet" id="done" hidden tabindex="-1" aria-labelledby="done-h">
+    <h2 id="done-h">ส่งรอบนี้แล้ว</h2>
+    <p id="done-text"></p>
+    <div class="row">
+      <button class="btn btn-primary" id="again" type="button">เริ่มรอบใหม่</button>
+      <a class="btn btn-line" id="done-folder" href="#" target="_blank" rel="noopener">ดูไฟล์ใน Drive</a>
+    </div>
+  </section>
+
+  <section class="history" aria-labelledby="hist-h">
+    <h2 id="hist-h">รอบที่ส่งจากเครื่องนี้</h2>
+    <ol id="history"></ol>
+    <p class="empty" id="history-empty">ยังไม่มี รอบที่ส่งแล้วจะขึ้นที่นี่</p>
+  </section>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="order.js?v=1"></script>
+</body>
+</html>

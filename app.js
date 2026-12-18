@@ -70,7 +70,8 @@
       return `<button class="posted" aria-pressed="${on}" data-key="${key(day.date, it.id, ch)}" data-day="${day.date}">${CH[ch]}</button>`;
     }).join('')}</div>` : '';
     const caps = it.captions.length ? `<div class="row"><span class="row-label">แคปชั่น</span>${it.captions.filter(c => captions[c]).map(c => `<button class="copy" data-cap="${c}">คัดลอกแคปชั่น ${LABEL[c] || CH[c]}</button>`).join('')}</div>` : '';
-    const head = `<h3>${esc(it.title)}</h3><p class="facts">${esc(facts)}</p>${n}`;
+    const ord = it.order ? `<p class="order-note"><b>สั่งโดย ${esc(it.order.sender || 'ทีม')}</b>${it.order.text ? ` ${esc(it.order.text)}` : ''}</p>` : '';
+    const head = `<h3>${esc(it.title)}</h3><p class="facts">${esc(facts)}</p>${ord}${n}`;
     if (it.kind === 'slides') return `<article class="item wide"><div class="body">${head}${mediaHTML(it)}${downloads}${posted}${caps}</div></article>`;
     return `<article class="item">${mediaHTML(it)}<div class="body">${head}${downloads}${posted}${caps}</div></article>`;
   }
@@ -91,9 +92,6 @@
   function render(data) {
     LABEL = data.captionLabels || {};
     const today = todayISO();
-    const todayDay = data.days.find(d => d.date === today && d.uploadFolder);
-    const folders = data.uploadFolders || {};
-    document.getElementById('upload-main').href = folders[today] || (todayDay ? todayDay.uploadFolder : data.uploadFolder);
     document.getElementById('folder-main').href = data.contentFolder;
     document.getElementById('plan-main').href = data.planDoc;
 
