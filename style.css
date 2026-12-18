@@ -31,6 +31,8 @@ a{color:inherit}
 .btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--body);font-weight:600;font-size:.95rem;text-decoration:none;border-radius:999px;padding:10px 18px;border:1.5px solid transparent;cursor:pointer;line-height:1.2;background:none}
 .btn-primary{background:var(--deck);color:#fff}
 .btn-primary:hover{background:#8c2c22}
+.btn-orange{background:#c8661c;color:#fff}
+.btn-orange:hover{background:#ad5714}
 .btn-ghost{border-color:rgba(255,255,255,.4);color:#f3f6ea}
 .btn-ghost:hover{background:rgba(255,255,255,.08)}
 
